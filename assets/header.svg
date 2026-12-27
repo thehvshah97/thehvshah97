@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Harshit Viren Shah — Software Engineer: Cloud Infrastructure, Distributed Systems &amp; Applied AI">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#34d399" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060a08"/>
+      <stop offset="55%" stop-color="#0a130f"/>
+      <stop offset="100%" stop-color="#0d1b15"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="208" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="880" height="210" fill="url(#bg)"/>
+    <rect width="880" height="210" fill="url(#grid)"/>
+    <rect width="880" height="210" fill="url(#glow)"/>
+
+    <!-- Top terminal chrome bar -->
+    <rect x="0" y="0" width="880" height="38" fill="#030605" fill-opacity="0.82"/>
+    <line x1="0" y1="38" x2="880" y2="38" stroke="#1d3328" stroke-width="1"/>
+
+    <!-- Window control dots -->
+    <circle cx="24" cy="19" r="5" fill="#f87171"/>
+    <circle cx="42" cy="19" r="5" fill="#fbbf24"/>
+    <circle cx="60" cy="19" r="5" fill="#34d399"/>
+
+    <text x="80" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7ea38e">
+      harshit@github: <tspan fill="#34d399" font-weight="600">~/profile</tspan>
+    </text>
+
+    <!-- Status pill -->
+    <rect x="716" y="9" width="144" height="20" rx="10" fill="#10241b" stroke="#264837" stroke-width="1"/>
+    <circle cx="731" cy="19" r="3.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="742" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#d1fae5">
+      status: building
+    </text>
+
+    <!-- Decorative right-side telemetry nodes -->
+    <g opacity="0.9">
+      <rect x="656" y="66" width="194" height="104" rx="10" fill="#0c1310" fill-opacity="0.82" stroke="#1d3328" stroke-width="1"/>
+      <text x="674" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#34d399" font-weight="600">
+        $ whoami --summary
+      </text>
+      <text x="674" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
+        role:  <tspan fill="#e5f5ec">SWE @ Cimpress</tspan>
+      </text>
+      <text x="674" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
+        deg:   <tspan fill="#e5f5ec">M.S. CS @ ASU</tspan>
+      </text>
+      <text x="674" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
+        base:  <tspan fill="#fbbf24">India</tspan>
+      </text>
+    </g>
+
+    <!-- Main heading & tagline -->
+    <text x="34" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#34d399" font-weight="600">
+      &gt; cat README.md
+    </text>
+
+    <text x="34" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#e5f5ec">
+      Harshit Viren Shah
+    </text>
+
+    <text x="34" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#b4d0c0">
+      Cloud Infrastructure · Distributed Systems · Applied AI &amp; Automation
+    </text>
+
+    <!-- Bottom accent line -->
+    <rect x="0" y="206" width="880" height="4" fill="url(#accentBar)"/>
+  </g>
+
+  <rect x="1" y="1" width="878" height="208" rx="14" fill="none" stroke="#1d3328" stroke-width="1.5"/>
+</svg>
