@@ -71,36 +71,56 @@ I'm a **Senior Software Engineer at Cimpress** building reliable, cost-efficient
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/thehvshah97/msgbridge">msgbridge</a></strong> · <code>Go</code><br/>
-      <sub>Extensible any-to-any message bridge (Kafka, AWS SQS, stdin/stdout, file) with a zero-dependency core envelope and shutdown-safe manual acks.</sub>
+      <sub>Extensible any-to-any message bridge (Kafka, AWS SQS, file/JSONL, stdin/stdout) with a zero-dependency core envelope, retries/DLQ, and shutdown-safe manual acks.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/thehvshah97/Design-Patterns">Design-Patterns</a></strong> · <code>Java 21</code><br/>
-      <sub>Runnable Maven catalog of all 23 Gang of Four patterns plus Blackboard &amp; MVC, complete with CLI runner and 26 JUnit 5 tests.</sub>
+      <strong><a href="https://github.com/thehvshah97/agentic-coding-skills">agentic-coding-skills</a></strong> · <code>Markdown · Shell</code><br/>
+      <sub>14 portable <code>SKILL.md</code> workflows (code review, PR authoring, debugging, TDD, architecture, security audit, and more) for Antigravity, Claude Code, Codex, and Cursor.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/thehvshah97/jobfit">jobfit</a></strong> · <code>Python · Typer · Typst</code><br/>
+      <sub>Local-first, ID-grounded job tailoring CLI that searches Greenhouse/Lever/Ashby ATS feeds and builds resumes, cover letters, cold emails, and skill-gap reports with zero hallucination.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/thehvshah97/uml-class-studio">UML Class Studio</a></strong> · <code>React 19 · TypeScript</code> · <a href="https://thehvshah97.github.io/uml-class-studio/">Live</a><br/>
+      <sub>Browser-based SVG class diagram editor with live Java &amp; TypeScript skeleton generation, undo/redo, JSON/CSV import-export, and SVG/2× PNG export.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/thehvshah97/LogicAttack">LogicAttack</a></strong> · <code>Python · Hugging Face</code><br/>
-      <sub>Propositional-logic adversarial attacks exposing reasoning weaknesses in RoBERTa, BERT (SNLI/MNLI), and FLAN-T5 — <strong>90% attack success rate</strong>.</sub>
+      <sub>Propositional-logic adversarial NLI attacks (9 + 2 templates across FLAN &amp; SNLI) with a pure-Python rule engine and RoBERTa-large evaluation — <strong>90% attack success rate</strong>.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/thehvshah97/RedditApi">RedditApi</a></strong> · <code>React · Django · Python</code><br/>
-      <sub>Structured query wrapper and real-time React/Django dashboard tracking global COVID-19 updates by tag and custom criteria.</sub>
+      <strong><a href="https://github.com/thehvshah97/Design-Patterns">Design-Patterns</a></strong> · <code>Java 21 · Maven</code><br/>
+      <sub>Complete catalog of all 23 Gang of Four patterns plus Blackboard &amp; MVC in cohesive UML-editor and classroom domains, with CLI runner and JUnit 5 tests.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/thehvshah97/CaptionGenerator">CaptionGenerator</a></strong> · <code>TensorFlow · Python · PHP</code><br/>
-      <sub>Deep RCNN + LSTM neural image captioning engine integrable across four social platforms — <strong>55.8 BLEU score</strong>.</sub>
+      <strong><a href="https://github.com/thehvshah97/RedditApi">RedditApi</a></strong> · <code>Java 17 · Spring Boot 3.2</code><br/>
+      <sub>OAuth2 client wrapper supporting <code>PASSWORD</code>, <code>CLIENT_CREDENTIALS</code>, and <code>AUTHORIZATION_CODE</code> flows with thread-safe token caching and auto 401 retry across 6 domain clients.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://thehvshah97.github.io/blog">Engineering Blog</a></strong> · <code>Astro</code><br/>
-      <sub>Writing on systems, architecture &amp; practical engineering:<br/>
-      • <a href="https://thehvshah97.github.io/blog/building-msgbridge">Why I Built msgbridge</a><br/>
-      • <a href="https://thehvshah97.github.io/blog/design-patterns-catalog-java">Design Patterns Explained Simply</a></sub>
+      <strong><a href="https://github.com/thehvshah97/CaptionGenerator">CaptionGenerator</a></strong> · <code>TensorFlow · VGG16 · Streamlit</code><br/>
+      <sub>End-to-end VGG16 + LSTM image captioning studio (5.53M params on Flickr8k, peak <strong>0.560 BLEU-1</strong>) with CLI, quote/hashtag enrichment, and Streamlit UI.</sub>
     </td>
   </tr>
 </table>
+
+<sub>See all 10+ projects (including <code>Covid-API</code>, <code>Covid-Tracker</code>, <code>BackPacker</code>, and <code>Leetcode</code>) at <a href="https://thehvshah97.github.io/projects">thehvshah97.github.io/projects</a>.</sub>
+
+---
+
+### Engineering Blog
+
+- **[Agentic Coding Skills: Better Habits for You, One Standard for Your Team](https://thehvshah97.github.io/blog/agentic-coding-skills)** — how portable `SKILL.md` workflows sharpen engineering habits and standardize team outputs
+- **[Why I Built msgbridge](https://thehvshah97.github.io/blog/building-msgbridge)** — designing an any-to-any message bridge in Go with a canonical envelope and shutdown-safe acks
+- **[Design Patterns Explained Simply](https://thehvshah97.github.io/blog/design-patterns-catalog-java)** — plain-English guide to all 23 GoF patterns plus Blackboard &amp; MVC in Java 21
+
+<sub>More writing at <a href="https://thehvshah97.github.io/blog">thehvshah97.github.io/blog</a>.</sub>
 
 ---
 
