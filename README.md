@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Harshit Viren Shah — Software Engineer: Cloud Infrastructure, Distributed Systems &amp; Applied AI" />
+  <img src="./assets/header.svg" width="100%" alt="Harshit Viren Shah — Senior Software Engineer: Cloud Infrastructure, Distributed Systems &amp; Applied AI" />
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
 
 ### About Me
 
-I'm a **Software Engineer at Cimpress** building reliable, cost-efficient cloud systems, low-latency backend services, and AI-assisted developer workflows. I care about clean architecture, measurable engineering impact, and shipping automation that actually saves teams time.
+I'm a **Senior Software Engineer at Cimpress** building reliable, cost-efficient cloud systems, low-latency backend services, and AI-assisted developer workflows. I care about clean architecture, measurable engineering impact, and shipping automation that actually saves teams time.
 
 - **Currently building:** AWS storage & caching optimizations, asynchronous traffic-shadowing rollouts, and an automated AI dev pipeline (`Jira → code generation agents → CI/CD`)
 - **Previously:** Software Engineer at **Arizona State University** (AWS, NLP chatbot, matching algorithms) and **WTW** (Azure orchestrators, REST integration layers, Elasticsearch, parallel provisioning)
@@ -54,7 +54,9 @@ I'm a **Software Engineer at Cimpress** building reliable, cost-efficient cloud 
 
 ### Experience Snapshot
 
-- **Software Engineer · [Cimpress](https://cimpress.com)** `Sep 2025 – Present` · *India*
+- **Senior Software Engineer · [Cimpress](https://cimpress.com)** `Jan 2027 – Present` · *India*
+  Promoted effective Jan 2027, continuing to work across cloud infrastructure, distributed backend services, and AI-driven engineering workflows
+- **Software Engineer · [Cimpress](https://cimpress.com)** `Sep 2025 – Dec 2026` · *India*
   Migrated legacy workloads to Linux (**$500K/yr** saved) · Engineered an S3 storage flow cutting NAT charges (**$100K/yr** saved) · Built an Amazon ElastiCache layer (**100ms → &lt;10ms**) · Shipped percentage-based traffic shadowing for zero-downtime dark launches · Automated an AI-driven Jira → agents → CI/CD delivery pipeline
 - **Software Engineer · Arizona State University** `Jul 2024 – Jul 2025` · *USA*
   Architected an AWS EC2-backed web app · Built an NLP intent-classification chatbot · Developed a multi-factor mentor–mentee matching engine

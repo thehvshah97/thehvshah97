@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Harshit Viren Shah — Software Engineer: Cloud Infrastructure, Distributed Systems &amp; Applied AI">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Harshit Viren Shah — Senior Software Engineer: Cloud Infrastructure, Distributed Systems &amp; Applied AI">
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#34d399" stroke-opacity="0.06" stroke-width="1"/>
@@ -51,17 +51,17 @@
 
     <!-- Decorative right-side telemetry nodes -->
     <g opacity="0.9">
-      <rect x="656" y="66" width="194" height="104" rx="10" fill="#0c1310" fill-opacity="0.82" stroke="#1d3328" stroke-width="1"/>
-      <text x="674" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#34d399" font-weight="600">
+      <rect x="640" y="66" width="210" height="104" rx="10" fill="#0c1310" fill-opacity="0.82" stroke="#1d3328" stroke-width="1"/>
+      <text x="658" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#34d399" font-weight="600">
         $ whoami --summary
       </text>
-      <text x="674" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
-        role:  <tspan fill="#e5f5ec">SWE @ Cimpress</tspan>
+      <text x="658" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
+        role:  <tspan fill="#e5f5ec">Sr. SWE @ Cimpress</tspan>
       </text>
-      <text x="674" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
+      <text x="658" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
         deg:   <tspan fill="#e5f5ec">M.S. CS @ ASU</tspan>
       </text>
-      <text x="674" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
+      <text x="658" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#b4d0c0">
         base:  <tspan fill="#fbbf24">India</tspan>
       </text>
     </g>
